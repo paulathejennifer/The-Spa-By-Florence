@@ -86,7 +86,7 @@ export default function Services() {
 
                 {/* Text */}
                 <div className="p-4 flex flex-col gap-2 flex-1">
-                  <h3 className="font-serif text-charcoal text-base font-semibold leading-snug">
+                  <h3 className="font-serif text-charcoal text-xl font-semibold leading-snug">
                     {service.title}
                   </h3>
                   <p className="font-sans text-warmgray text-base leading-relaxed flex-1">
